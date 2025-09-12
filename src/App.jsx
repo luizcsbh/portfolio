@@ -203,6 +203,10 @@ function App() {
               </h3>
               <div className="space-y-4">
                 <div>
+                  <h4 className="font-medium text-slate-900 dark:text-white">Analista de Desenvolvimento Senior</h4>
+                  <p className="text-slate-600 dark:text-slate-300">Expertise • 07/2025</p>
+                </div>
+                <div>
                   <h4 className="font-medium text-slate-900 dark:text-white">Desenvolvedor Senior</h4>
                   <p className="text-slate-600 dark:text-slate-300">Prodemge • 11/2022 - 06/2024</p>
                 </div>
